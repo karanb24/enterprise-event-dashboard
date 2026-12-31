@@ -1,6 +1,6 @@
 Enterprise Dashboard (MERN Stack)
 
-Live Demo: https://mern-event-management-ss19-2cqosvp8j-rutwiks-projects-3e32d3b9.vercel.app/
+[Live demo · Enterprise Event Dashboard](https://enterprise-dashboard-green.vercel.app/login)
 
 Overview
 
@@ -74,15 +74,14 @@ Deployment: Vercel (Frontend), Render (Backend)
 
 Usage
 
-Visit the live demo: Login Page
+Open the [login page](https://enterprise-dashboard-green.vercel.app/login).
 
 Login as Admin or User
 
 Explore dashboard features according to your role
 
-Contact:
-📧 rutwikbanda2022@gmail.com
+## Contact and credits
 
-For any help, suggestions, or queries regarding this project, you can reach me at:
+For questions about this deployment, contact [Karan (@karanb24)](https://github.com/karanb24).
 
-📧 rutwikbanda2022@gmail.com
+Based on [Rutwik8257/mern-event-management](https://github.com/Rutwik8257/mern-event-management).
